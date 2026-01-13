@@ -8,27 +8,26 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Sikkim Travels - Discover the Eastern Himalayas",
+  title: "Sikkim Local Tours- Discover the Eastern Himalayas",
   description:
     "Authentic Sikkim travel packages with WhatsApp-first booking. Adventure, culture, trekking, and mountain experiences in the Eastern Himalayas.",
-  generator: "v0.app",
   keywords: ["Sikkim tourism", "travel packages", "Himalayan trek", "Kanchenjunga", "East Sikkim"],
   icons: {
     icon: [
       {
-        url: "/icon-light-32x32.png",
+        url: "/favicon.png",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/icon-dark-32x32.png",
+        url: "/favicon.png",
         media: "(prefers-color-scheme: dark)",
       },
       {
-        url: "/icon.svg",
+        url: "/favicon.png",
         type: "image/svg+xml",
       },
     ],
-    apple: "/apple-icon.png",
+    apple: "/favicon.png",
   },
 }
 
