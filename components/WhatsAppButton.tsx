@@ -1,6 +1,6 @@
 // Floating WhatsApp button with prefilled message
 export default function WhatsAppButton() {
-  const phoneNumber = "919876543210" // Replace with your WhatsApp number
+  const phoneNumber = "6294910181" // Replace with your WhatsApp number
   const message = "Hi! I'm interested in your Sikkim travel packages. Can you help me plan my trip?" // Prefilled message
 
   // URL encode the message
