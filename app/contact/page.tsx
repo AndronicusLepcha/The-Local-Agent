@@ -48,7 +48,7 @@ export default function Contact() {
                     <span className="text-2xl">💬</span> WhatsApp (Preferred)
                   </h3>
                   <a
-                    href="https://wa.me/919876543210"
+                    href="https://wa.me/6294910181"
                     className="text-accent hover:text-accent/80 transition-colors text-lg"
                   >
                     +91 6294910181

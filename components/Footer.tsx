@@ -58,7 +58,7 @@ export default function Footer() {
             <h4 className="font-semibold mb-4">Contact Us</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/80">
               <li>
-                <a href="https://wa.me/919876543210" className="hover:text-primary-foreground transition-colors">
+                <a href="https://wa.me/6294910181" className="hover:text-primary-foreground transition-colors">
                   WhatsApp
                 </a>
               </li>

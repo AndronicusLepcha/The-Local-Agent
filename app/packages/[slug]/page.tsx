@@ -331,7 +331,7 @@ export default function PackageDetails({ params }: Props) {
               Get in touch with our team via WhatsApp for booking, queries, and customizations
             </p>
             <a
-              href={`https://wa.me/919876543210?text=Hi! I'm interested in the ${pkg.title} package. Can you provide more details?`}
+              href={`https://wa.me/6294910181?text=Hi! I'm interested in the ${pkg.title} package. Can you provide more details?`}
               className="inline-block bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors"
             >
               Book on WhatsApp

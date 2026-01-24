@@ -96,7 +96,7 @@ export default function Packages() {
             for personalized itineraries.
           </p>
           <a
-            href="https://wa.me/919876543210?text=I'd like to customize a Sikkim package"
+            href="https://wa.me/6294910181?text=I'd like to customize a Sikkim package"
             className="inline-block bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors"
           >
             Get Custom Quote
