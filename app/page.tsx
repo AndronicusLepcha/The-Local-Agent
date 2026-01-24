@@ -128,7 +128,7 @@ export default function Home() {
             Start planning your Sikkim adventure today. Message us on WhatsApp for instant support and custom packages.
           </p>
           <a
-            href="https://wa.me/919876543210?text=Hi! I'm interested in Sikkim packages. Can you help me plan?"
+            href="https://wa.me/6294910181?text=Hi! I'm interested in Sikkim packages. Can you help me plan?"
             className="inline-block bg-accent text-primary px-8 py-3 rounded-lg font-semibold hover:bg-accent/90 transition-colors"
           >
             Chat on WhatsApp
